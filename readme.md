@@ -176,19 +176,6 @@ Some of them are built while learning, so the main goal is not perfection, but u
   <img src="https://img.shields.io/badge/Fish_Shell-4AAE47?style=flat&logo=gnubash&logoColor=white" />
 </p>
 
----
-
-## Language usage
-
-<p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=warmdev17&layout=compact&theme=github_dark&hide_border=true" 
-    alt="Top languages" 
-  />
-</p>
-
----
-
 ## What I'm aiming for
 
 ```txt
