@@ -135,45 +135,45 @@ Some of them are built while learning, so the main goal is not perfection, but u
 ### Languages
 
 <p>
-  <img src="https://img.shields.io/badge/Go-89B4FA?style=flat&logo=go&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/TypeScript-89B4FA?style=flat&logo=typescript&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/JavaScript-F9E2AF?style=flat&logo=javascript&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/Lua-CBA6F7?style=flat&logo=lua&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Go-313244?style=for-the-badge&logo=go&logoColor=89B4FA" />
+  <img src="https://img.shields.io/badge/TypeScript-313244?style=for-the-badge&logo=typescript&logoColor=89B4FA" />
+  <img src="https://img.shields.io/badge/JavaScript-313244?style=for-the-badge&logo=javascript&logoColor=F9E2AF" />
+  <img src="https://img.shields.io/badge/Lua-313244?style=for-the-badge&logo=lua&logoColor=CBA6F7" />
 </p>
 
 ### Backend
 
 <p>
-  <img src="https://img.shields.io/badge/Go_Backend-89B4FA?style=flat&logo=go&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/REST_API-585B70?style=flat&logoColor=CDD6F4" />
-  <img src="https://img.shields.io/badge/PostgreSQL-74C7EC?style=flat&logo=postgresql&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Go_Backend-313244?style=for-the-badge&logo=go&logoColor=89B4FA" />
+  <img src="https://img.shields.io/badge/REST_API-313244?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PostgreSQL-313244?style=for-the-badge&logo=postgresql&logoColor=74C7EC" />
 </p>
 
 ### DevOps & Infrastructure
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-F9E2AF?style=flat&logo=linux&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/Docker-89B4FA?style=flat&logo=docker&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/Docker_Compose-74C7EC?style=flat&logo=docker&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/Nginx-A6E3A1?style=flat&logo=nginx&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/CI/CD-F5C2E7?style=flat&logo=githubactions&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Linux-313244?style=for-the-badge&logo=linux&logoColor=F9E2AF" />
+  <img src="https://img.shields.io/badge/Docker-313244?style=for-the-badge&logo=docker&logoColor=89B4FA" />
+  <img src="https://img.shields.io/badge/Docker_Compose-313244?style=for-the-badge&logo=docker&logoColor=74C7EC" />
+  <img src="https://img.shields.io/badge/Nginx-313244?style=for-the-badge&logo=nginx&logoColor=A6E3A1" />
+  <img src="https://img.shields.io/badge/CI/CD-313244?style=for-the-badge&logo=githubactions&logoColor=F5C2E7" />
 </p>
 
 ### Frontend
 
 <p>
-  <img src="https://img.shields.io/badge/React-74C7EC?style=flat&logo=react&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/Vite-CBA6F7?style=flat&logo=vite&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/CSS-89B4FA?style=flat&logo=css3&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/React-313244?style=for-the-badge&logo=react&logoColor=74C7EC" />
+  <img src="https://img.shields.io/badge/Vite-313244?style=for-the-badge&logo=vite&logoColor=CBA6F7" />
+  <img src="https://img.shields.io/badge/CSS-313244?style=for-the-badge&logo=css3&logoColor=89B4FA" />
 </p>
 
 ### Tools
 
 <p>
-  <img src="https://img.shields.io/badge/Neovim-A6E3A1?style=flat&logo=neovim&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/Git-FAB387?style=flat&logo=git&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/tmux-94E2D5?style=flat&logo=tmux&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/Fish_Shell-94E2D5?style=flat&logo=fishshell&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Neovim-313244?style=for-the-badge&logo=neovim&logoColor=A6E3A1" />
+  <img src="https://img.shields.io/badge/Git-313244?style=for-the-badge&logo=git&logoColor=FAB387" />
+  <img src="https://img.shields.io/badge/tmux-313244?style=for-the-badge&logo=tmux&logoColor=94E2D5" />
+  <img src="https://img.shields.io/badge/Fish_Shell-313244?style=for-the-badge&logo=fishshell&logoColor=94E2D5" />
 </p>
 
 ## What I'm aiming for
