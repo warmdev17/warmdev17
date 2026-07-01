@@ -7,11 +7,11 @@
 
 <p align="center">
   <a href="https://github.com/warmdev17">
-    <img src="https://img.shields.io/badge/GitHub-warmdev17-181717?style=flat&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-warmdev17-313244?style=flat&logo=github&logoColor=CDD6F4" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Backend_&_DevOps-00ADD8?style=flat&logo=go" />
-  <img src="https://img.shields.io/badge/OS-Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Editor-Neovim-57A143?style=flat&logo=neovim&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Backend_&_DevOps-89B4FA?style=flat&logo=go&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/OS-Linux-F9E2AF?style=flat&logo=linux&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Editor-Neovim-A6E3A1?style=flat&logo=neovim&logoColor=1E1E2E" />
 </p>
 
 ---
@@ -135,45 +135,45 @@ Some of them are built while learning, so the main goal is not perfection, but u
 ### Languages
 
 <p>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-89B4FA?style=flat&logo=go&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/TypeScript-89B4FA?style=flat&logo=typescript&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/JavaScript-F9E2AF?style=flat&logo=javascript&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Lua-CBA6F7?style=flat&logo=lua&logoColor=1E1E2E" />
 </p>
 
 ### Backend
 
 <p>
-  <img src="https://img.shields.io/badge/Go_Backend-00ADD8?style=flat&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_API-000000?style=flat" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go_Backend-89B4FA?style=flat&logo=go&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/REST_API-585B70?style=flat&logoColor=CDD6F4" />
+  <img src="https://img.shields.io/badge/PostgreSQL-74C7EC?style=flat&logo=postgresql&logoColor=1E1E2E" />
 </p>
 
 ### DevOps & Infrastructure
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI/CD-000000?style=flat&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-F9E2AF?style=flat&logo=linux&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Docker-89B4FA?style=flat&logo=docker&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Docker_Compose-74C7EC?style=flat&logo=docker&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Nginx-A6E3A1?style=flat&logo=nginx&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/CI/CD-F5C2E7?style=flat&logo=githubactions&logoColor=1E1E2E" />
 </p>
 
 ### Frontend
 
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-74C7EC?style=flat&logo=react&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Vite-CBA6F7?style=flat&logo=vite&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/CSS-89B4FA?style=flat&logo=css3&logoColor=1E1E2E" />
 </p>
 
 ### Tools
 
 <p>
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=flat&logo=neovim&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/tmux-1BB91F?style=flat&logo=tmux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Fish_Shell-4AAE47?style=flat&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Neovim-A6E3A1?style=flat&logo=neovim&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Git-FAB387?style=flat&logo=git&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/tmux-94E2D5?style=flat&logo=tmux&logoColor=1E1E2E" />
+  <img src="https://img.shields.io/badge/Fish_Shell-94E2D5?style=flat&logo=fishshell&logoColor=1E1E2E" />
 </p>
 
 ## What I'm aiming for
