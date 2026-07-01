@@ -1,18 +1,28 @@
 <h1 align="center">Hi, I'm Hiếu 👋</h1>
 
 <p align="center">
-  <b>Backend & DevOps-oriented developer from Vietnam</b><br/>
-  I enjoy building backend services, automation tools, and Linux-based developer workflows.
+  <strong>Backend & DevOps-oriented developer from Vietnam</strong>
+</p>
+
+<p align="center">
+  Building backend services • Automating workflows • Living in Linux
 </p>
 
 <p align="center">
   <a href="https://github.com/warmdev17">
-    <img src="https://img.shields.io/badge/GitHub-warmdev17-313244?style=flat&logo=github&logoColor=CDD6F4" />
+    <img src="https://img.shields.io/badge/GitHub-warmdev17-313244?style=for-the-badge&logo=github&logoColor=CDD6F4" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Backend_&_DevOps-89B4FA?style=flat&logo=go&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/OS-Linux-F9E2AF?style=flat&logo=linux&logoColor=1E1E2E" />
-  <img src="https://img.shields.io/badge/Editor-Neovim-A6E3A1?style=flat&logo=neovim&logoColor=1E1E2E" />
+
+  <img src="https://img.shields.io/badge/Linux-313244?style=for-the-badge&logo=linux&logoColor=F9E2AF" />
+
+  <img src="https://img.shields.io/badge/Go-313244?style=for-the-badge&logo=go&logoColor=89B4FA" />
+
+  <img src="https://img.shields.io/badge/Neovim-313244?style=for-the-badge&logo=neovim&logoColor=A6E3A1" />
 </p>
+
+---
+
+> Learning seriously. Building consistently. Automating everything I can.
 
 ---
 
